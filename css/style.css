@@ -102,7 +102,7 @@ nav.links a:hover, nav.links a[aria-current="page"]{ color:var(--teal-deep); }
 .nav-toggle[aria-expanded="true"]::after{ transform:translateY(-5px) rotate(-45deg); }
 .nav-toggle[aria-expanded="true"] span{ opacity:0; }
 
-@media (max-width:880px){
+@media (max-width:1000px){
   .nav-toggle{ display:block; }
   nav.links{
     display:none; position:absolute; top:100%; left:0; right:0;
